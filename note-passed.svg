@@ -1,0 +1,14 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="760" height="420" viewBox="0 0 760 420">
+  <rect width="760" height="420" fill="#f8f5ef"/>
+  <g transform="translate(58 42) rotate(-.8 320 170)">
+    <rect width="640" height="318" rx="14" fill="#fffdf6" stroke="#ded4c6" stroke-width="3"/>
+    <g stroke="#d9e2f3" stroke-width="2">
+      <line x1="38" y1="78" x2="602" y2="78"/><line x1="38" y1="122" x2="602" y2="122"/><line x1="38" y1="166" x2="602" y2="166"/><line x1="38" y1="210" x2="602" y2="210"/><line x1="38" y1="254" x2="602" y2="254"/>
+    </g>
+    <text x="44" y="61" font-family="Comic Sans MS, Bradley Hand, cursive" font-size="33" fill="#38537d">Swiped left / passed.</text>
+    <text x="44" y="107" font-family="Comic Sans MS, Bradley Hand, cursive" font-size="30" fill="#38537d">Layout was not the right fit.</text>
+    <text x="44" y="151" font-family="Comic Sans MS, Bradley Hand, cursive" font-size="30" fill="#38537d">Keep hidden unless pending</text>
+    <text x="44" y="195" font-family="Comic Sans MS, Bradley Hand, cursive" font-size="30" fill="#38537d">filter is selected.</text>
+    <path d="M480 230 L570 230 M525 185 L525 275" stroke="#d9a64b" stroke-width="5" stroke-linecap="round" transform="rotate(45 525 230)"/>
+  </g>
+</svg>

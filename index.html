@@ -1,0 +1,185 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>254 Realty Group - Final Tour Summary</title>
+  <link rel="stylesheet" href="styles.css" />
+</head>
+<body>
+  <header class="topbar">
+    <div class="brand">
+      <div class="brand-box">254</div>
+      <div class="brand-text">THE 254<br />REALTY GROUP</div>
+    </div>
+
+    <nav class="nav-actions">
+      <a href="https://app.254group.com/app-home/">Saved Homes</a>
+      <button class="nav-pill" data-page="summaryPage">Final Tour Summary</button>
+    </nav>
+  </header>
+
+  <main id="summaryPage" class="page active-page">
+    <section class="hero panel">
+      <div>
+        <div class="eyebrow">Finalized Tour</div>
+        <h1>THAT'S A WRAP!</h1>
+        <p class="hero-subtitle">Your personalized 254 Realty tour summary is ready.</p>
+        <p class="hero-copy">Review your favorite homes, notes, and next steps below.</p>
+      </div>
+
+      <div class="hero-buttons">
+        <button class="btn" data-action="download">⇩ Download Summary</button>
+        <button class="btn navy" data-url="https://app.254group.com/app-home/">Back to Saved Homes</button>
+      </div>
+    </section>
+
+    <section class="summary panel">
+      <div>
+        <h2><span id="homeCount">2</span> Saved Homes</h2>
+      </div>
+
+      <div class="stats">
+        <div class="stat"><span class="stat-icon">☆</span><div><strong>2</strong><span>Favorites</span></div></div>
+        <div class="stat"><span class="stat-icon">▱</span><div><strong>2</strong><span>Notes</span></div></div>
+        <div class="stat"><span class="stat-icon">♡</span><div><strong>2</strong><span>Liked</span></div></div>
+        <div class="stat"><span class="stat-icon">⊘</span><div><strong>1</strong><span>Pending / Passed</span></div></div>
+      </div>
+    </section>
+
+    <section class="toolbar panel">
+      <div class="filters" id="filters">
+        <button class="chip active" data-filter="liked">♡ Liked Homes</button>
+        <button class="chip" data-filter="favorite">☆ Favorites</button>
+        <button class="chip" data-filter="pending">⊘ Pending (Passed)</button>
+        <button class="chip" data-filter="all">▦ All</button>
+      </div>
+
+      <div class="view-tools">
+        <div class="sort-wrap">
+          <button class="sort-btn" id="sortBtn">
+            <span>Sort by: <strong id="sortLabel">Date Added</strong></span>
+            <span>⌄</span>
+          </button>
+
+          <div class="sort-menu" id="sortMenu">
+            <button data-sort="date">✓ Date Added</button>
+            <button data-sort="bedrooms">Bedrooms</button>
+            <button data-sort="bathrooms">Bathrooms</button>
+            <button data-sort="price">Price</button>
+            <button data-sort="sqft">Square Footage</button>
+          </div>
+        </div>
+
+        <div class="view-toggle">
+          <button class="view-btn active" data-view="cards">▦ Cards</button>
+          <button class="view-btn" data-view="list">☷ List</button>
+        </div>
+      </div>
+    </section>
+
+    <section class="cards" id="cards">
+      <article class="home-card" data-tags="favorite liked notes" data-price="325000" data-bedrooms="4" data-bathrooms="2" data-sqft="2581" data-date="1">
+        <div class="image image-one">
+          <div class="badges"><span>☆ Favorite</span><span>For Sale</span><span>Liked</span></div>
+          <button class="heart" data-action="favorite" aria-label="favorite home">♡</button>
+        </div>
+        <div class="card-body">
+          <div class="card-title-row"><h3>$325,000</h3><span>Tour Stop 01</span></div>
+          <div class="details"><span>▰ 4 Beds</span><span>♨ 2 Baths</span><span>◰ 2,581 Sq Ft</span><span>|</span><span>House for Sale</span></div>
+          <p class="address">626 Sommerfeld Dr, Waco, TX 76705</p>
+          <p class="mls">MLS ID #21010056 · NTREIS</p>
+          <div class="notes">
+            <div class="note-box"><h4>Typed Notes</h4><p>Loved the lot size and privacy. Ask agent about roof age and utility costs.</p></div>
+            <div class="note-box handwritten"><h4>Handwritten Note</h4><img src="note-1.svg" alt="Handwritten note for 626 Sommerfeld Drive" class="note-thumb" /><button data-note-image="note-1.svg">⌕ View note image</button></div>
+          </div>
+          <div class="card-actions">
+            <button class="btn navy" data-url="https://app.254group.com/properties/">View Details</button>
+            <button class="btn" data-edit-note="626 Sommerfeld Dr">Edit Notes</button>
+            <button class="btn gold" data-url="https://app.254group.com/contact/">Ask Agent</button>
+          </div>
+        </div>
+      </article>
+
+      <article class="home-card" data-tags="favorite liked notes" data-price="354999" data-bedrooms="5" data-bathrooms="2" data-sqft="1964" data-date="2">
+        <div class="image image-two">
+          <div class="badges"><span>☆ Favorite</span><span>For Sale</span><span>Liked</span></div>
+          <button class="heart" data-action="favorite" aria-label="favorite home">♡</button>
+        </div>
+        <div class="card-body">
+          <div class="card-title-row"><h3>$354,999</h3><span>Tour Stop 02</span></div>
+          <div class="details"><span>▰ 5 Beds</span><span>♨ 2 Baths</span><span>◰ 1,964 Sq Ft</span><span>|</span><span>House for Sale</span></div>
+          <p class="address">232 Gifford Dr, Kissimmee, FL 34758</p>
+          <p class="mls">MLS ID #S5148208 · STELLAR MLS</p>
+          <div class="notes">
+            <div class="note-box"><h4>Typed Notes</h4><p>Strong layout and curb appeal. Pending status needs confirmation before next step.</p></div>
+            <div class="note-box handwritten"><h4>Handwritten Note</h4><img src="note-2.svg" alt="Handwritten note for 232 Gifford Drive" class="note-thumb" /><button data-note-image="note-2.svg">⌕ View note image</button></div>
+          </div>
+          <div class="card-actions">
+            <button class="btn navy" data-url="https://app.254group.com/properties/">View Details</button>
+            <button class="btn" data-edit-note="232 Gifford Dr">Edit Notes</button>
+            <button class="btn gold" data-url="https://app.254group.com/contact/">Ask Agent</button>
+          </div>
+        </div>
+      </article>
+
+      <article class="home-card" data-tags="pending notes" data-price="389900" data-bedrooms="4" data-bathrooms="3" data-sqft="2210" data-date="3">
+        <div class="image image-three">
+          <div class="badges"><span>Pending</span><span>Swiped Left</span><span>Passed</span></div>
+          <button class="heart" data-action="favorite" aria-label="favorite home">♡</button>
+        </div>
+        <div class="card-body">
+          <div class="card-title-row"><h3>$389,900</h3><span>Pending / Passed</span></div>
+          <div class="details"><span>▰ 4 Beds</span><span>♨ 3 Baths</span><span>◰ 2,210 Sq Ft</span><span>|</span><span>Passed Home</span></div>
+          <p class="address">918 W 5th St, McGregor, TX 76657</p>
+          <p class="mls">MLS ID #2099812 · NTREIS</p>
+          <div class="notes">
+            <div class="note-box"><h4>Typed Notes</h4><p>Client swiped left. Nice home, but layout did not feel like the right fit.</p></div>
+            <div class="note-box handwritten"><h4>Handwritten Note</h4><img src="note-passed.svg" alt="Handwritten note for passed property" class="note-thumb" /><button data-note-image="note-passed.svg">⌕ View note image</button></div>
+          </div>
+          <div class="card-actions">
+            <button class="btn navy" data-url="https://app.254group.com/properties/">View Details</button>
+            <button class="btn" data-edit-note="918 W 5th St">Edit Notes</button>
+            <button class="btn gold" data-url="https://app.254group.com/contact/">Ask Agent</button>
+          </div>
+        </div>
+      </article>
+    </section>
+
+    <section class="next-step">
+      <div><div class="eyebrow">Next Step</div><h2>Ready for the next step?</h2><p>Revisit a favorite or schedule another guided tour with a 254 Realty expert.</p></div>
+      <button class="btn gold" data-page="schedulePage">▣ Schedule a Tour with an Agent</button>
+      <span class="watermark">254</span>
+    </section>
+  </main>
+
+  <main id="schedulePage" class="page">
+    <section class="hero panel">
+      <div><div class="eyebrow">Schedule a Tour</div><h1>Choose Your Agent</h1></div>
+      <div class="hero-buttons"><button class="btn navy" data-page="summaryPage">Back to Tour Summary</button></div>
+    </section>
+    <section class="agent-grid">
+      <article class="agent-card"><div class="avatar">JG</div><h3>Jonathan Grant</h3><p>Realtor®<br>jonathan@254Group.com<br>254-715-3506</p><button class="btn gold" data-agent="Jonathan Grant" data-calendly="https://calendly.com/jonathan-254/tour">Select Agent</button></article>
+      <article class="agent-card"><div class="avatar">CH</div><h3>Clint Harp</h3><p>Partner / Agent<br>clint@254Group.com<br>254-717-4048</p><button class="btn gold" data-agent="Clint Harp" data-calendly="https://calendly.com/clint-254/tour">Select Agent</button></article>
+      <article class="agent-card"><div class="avatar">AW</div><h3>Aaron Williams</h3><p>Agent<br>Aaron@254Group.com<br>254-652-1812</p><button class="btn gold" data-agent="Aaron Williams" data-calendly="https://calendly.com/aaron-254/tour">Select Agent</button></article>
+    </section>
+    <section class="booking-panel panel" id="bookingPanel">
+      <div class="eyebrow">Calendly-style booking</div>
+      <h2 id="bookingTitle">Select an agent</h2>
+      <p id="bookingMeta">Choose an agent above to show available tour windows.</p>
+      <div class="time-grid" id="timeGrid"></div>
+      <div class="form-grid">
+        <label>Your Name<input id="clientName" placeholder="Client name"></label>
+        <label>Your Email<input id="clientEmail" placeholder="client@email.com"></label>
+        <label class="full">Tour Notes<textarea id="tourNotes" placeholder="Add preferred homes, dates, or questions."></textarea></label>
+      </div>
+      <div class="hero-buttons booking-actions"><button class="btn" id="openCalendly">Open Agent Calendly</button><button class="btn gold" id="sendTourRequest">Send Tour Request</button></div>
+    </section>
+  </main>
+
+  <div class="modal" id="noteModal"><div class="modal-card image-modal"><button class="modal-x" data-close-modal>×</button><h2>Handwritten Note</h2><img id="largeNoteImage" alt="Large handwritten note preview" /></div></div>
+  <div class="modal" id="editModal"><div class="modal-card"><button class="modal-x" data-close-modal>×</button><h2>Edit Notes</h2><p id="editNoteProperty"></p><textarea id="editNoteText">Update client notes here.</textarea><div class="modal-actions"><button class="btn" data-close-modal>Cancel</button><button class="btn gold" id="saveNoteBtn">Save Note</button></div></div></div>
+  <div class="toast" id="toast">Action completed</div>
+  <script src="script.js"></script>
+</body>
+</html>
